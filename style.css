@@ -575,6 +575,7 @@ nav {
     /* align-items: center; */
     /* text-align: right; */
     flex-direction: column;
+    align-items: flex-start;
 }
 
 .conLeft .heading2 {
@@ -592,6 +593,7 @@ nav {
 
     .conRight {
         width: auto;
+        align-items: center;
     }
 }
 
