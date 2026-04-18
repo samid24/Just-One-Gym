@@ -591,9 +591,12 @@ nav {
         text-align: center;
     }
 
+    .conLeft {
+        align-items: center;
+    }
+    
     .conRight {
         width: auto;
-        align-items: center;
     }
 }
 
